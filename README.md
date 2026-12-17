@@ -1,4 +1,4 @@
-<p align="center">
+[<p align="center">
   <img src="./banner.png" width="100%" alt="Luis Pech — Full-Stack Developer · React · Laravel">
 </p>
 
@@ -43,3 +43,4 @@ exploring LynxJS for cross-platform mobile interfaces.
 ## GitHub activity
 
 ![Luis Pech's GitHub contribution streak](https://streak-stats.demolab.com/?user=luisfstack-crypto&theme=github-dark-blue&hide_border=true)
+](https://chatgpt.com/local/6b2450d0-3d88-83ea-97d9-c5fb4a6af0e0)
