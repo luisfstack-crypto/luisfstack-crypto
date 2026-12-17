@@ -15,7 +15,7 @@ to storefronts that let customers place an order through WhatsApp.
 | [Soluciones Edgar](https://github.com/luisfstack-crypto/soluciones-edgar) | Staff manage orders in an admin panel, and clients access their PDF results through role-based accounts. | Laravel, Filament, PostgreSQL, Cloudflare R2 |
 | [Sazory](https://github.com/luisfstack-crypto/Sazory) | Bakery customers browse desserts, build a cart and send their order through WhatsApp. | HTML, CSS, JavaScript |
 | [Anime Blog](https://github.com/luisfstack-crypto/anime-blog-frontend) | A publishing frontend with an editor, a dashboard and routes for managing posts. | React, React Router, Tailwind CSS, Vite |
-| [Northwind Data Warehouse](https://github.com/luisfstack-crypto/P2_DW_Northwind_SSIS) | An ETL pipeline turns order records into a star schema for analysis by product, customer and team. | SQL Server, SSIS |
+| [Northwind Data Warehouse](https://github.com/luisfstack-crypto/P2_DW_Northwind_SSIS) | An ETL pipeline turns order records into a star schema for analysis by product, customer and time. | SQL Server, SSIS |
 
 ## Technologies I use
 
