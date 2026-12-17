@@ -1,12 +1,8 @@
-[<p align="center">
-  <img src="./banner.png" width="100%" alt="Luis Pech — Full-Stack Developer · React · Laravel">
-</p>
+<img src="./banner.png" width="100%" alt="Luis Pech — Full-Stack Developer · React · Laravel">
 
 [Portfolio](https://portfolio-phi-ebon-34.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/luis-pech)
 
-Hi, I'm Luis, also known as **Grimm**. I build web applications with PHP, Laravel,
-TypeScript and React. My projects range from order management and document delivery
-to storefronts that let customers place an order through WhatsApp.
+Hi, I'm Luis, also known as **Grimm**. I build web applications with PHP, Laravel, TypeScript and React. My projects range from order management and document delivery to storefronts that let customers place an order through WhatsApp.
 
 ## Selected projects
 
@@ -14,12 +10,14 @@ to storefronts that let customers place an order through WhatsApp.
 | --- | --- | --- |
 | [Soluciones Edgar](https://github.com/luisfstack-crypto/soluciones-edgar) | Staff manage orders in an admin panel, and clients access their PDF results through role-based accounts. | Laravel, Filament, PostgreSQL, Cloudflare R2 |
 | [Sazory](https://github.com/luisfstack-crypto/Sazory) | Bakery customers browse desserts, build a cart and send their order through WhatsApp. | HTML, CSS, JavaScript |
-| [Anime Blog](https://github.com/luisfstack-crypto/anime-blog-frontend) | A publishing frontend with an editor, a dashboard and routes for managing posts. | React, React Router, Tailwind CSS, Vite |
+| [Anime Blog](https://github.com/luisfstack-crypto/anime-blog-frontend) | Authors write and edit posts, and administrators manage content from a dashboard. | React, React Router, Tailwind CSS, Vite |
 | [Northwind Data Warehouse](https://github.com/luisfstack-crypto/P2_DW_Northwind_SSIS) | An ETL pipeline turns order records into a star schema for analysis by product, customer and time. | SQL Server, SSIS |
 
 ## Technologies I use
 
 ![PHP, Laravel, TypeScript, React, Vue, Tailwind CSS, PostgreSQL and Flutter](https://skillicons.dev/icons?i=php,laravel,ts,react,vue,tailwind,postgres,flutter&perline=8)
+
+![Git, Docker, Vite, npm, Node.js, MongoDB, SQLite, Python, C#, Postman, Supabase, Vercel, Next.js, Astro, JavaScript, Bootstrap, HTML, CSS, Figma and Arduino](https://skillicons.dev/icons?i=git,docker,vite,npm,nodejs,mongodb,sqlite,py,cs,postman,supabase,vercel,nextjs,astro,js,bootstrap,html,css,figma,arduino&perline=10)
 
 **Web** · Laravel, Filament, Livewire, Blade, React, Next.js, Vue.js, Astro  
 **Backend & data** · PHP 8.x, NestJS, Node.js, Express, C# / ASP.NET, PostgreSQL, MySQL, SQL Server  
@@ -37,10 +35,13 @@ to storefronts that let customers place an order through WhatsApp.
 
 ## Currently learning
 
-I'm strengthening my Python foundations through Cisco Python Essentials and
-exploring LynxJS for cross-platform mobile interfaces.
+I'm strengthening my Python foundations through Cisco Python Essentials and exploring LynxJS for cross-platform mobile interfaces.
 
 ## GitHub activity
 
 ![Luis Pech's GitHub contribution streak](https://streak-stats.demolab.com/?user=luisfstack-crypto&theme=github-dark-blue&hide_border=true)
-](https://chatgpt.com/local/6b2450d0-3d88-83ea-97d9-c5fb4a6af0e0)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luisfstack-crypto/luisfstack-crypto/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/luisfstack-crypto/luisfstack-crypto/output/snake.svg" width="100%" alt="Animated snake moving across my GitHub contributions">
+</picture>
