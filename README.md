@@ -1,6 +1,5 @@
 <p align="center">
-  <img width="100%" alt="Luis Pech — Full-stack developer"
-    src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1526,100:193B63&height=170&text=Luis%20Pech&fontColor=FFFFFF&fontSize=58&fontAlign=26&fontAlignY=48&desc=Full-stack%20developer&descAlign=26&descAlignY=73&descSize=21" />
+  <img src="./banner.png" width="100%" alt="Luis Pech — Full-Stack Developer · React · Laravel">
 </p>
 
 [Portfolio](https://portfolio-phi-ebon-34.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/luis-pech)
@@ -16,7 +15,7 @@ to storefronts that let customers place an order through WhatsApp.
 | [Soluciones Edgar](https://github.com/luisfstack-crypto/soluciones-edgar) | Staff manage orders in an admin panel, and clients access their PDF results through role-based accounts. | Laravel, Filament, PostgreSQL, Cloudflare R2 |
 | [Sazory](https://github.com/luisfstack-crypto/Sazory) | Bakery customers browse desserts, build a cart and send their order through WhatsApp. | HTML, CSS, JavaScript |
 | [Anime Blog](https://github.com/luisfstack-crypto/anime-blog-frontend) | A publishing frontend with an editor, a dashboard and routes for managing posts. | React, React Router, Tailwind CSS, Vite |
-| [Northwind Data Warehouse](https://github.com/luisfstack-crypto/P2_DW_Northwind_SSIS) | An ETL pipeline turns order records into a star schema for analysis by product, customer and time. | SQL Server, SSIS |
+| [Northwind Data Warehouse](https://github.com/luisfstack-crypto/P2_DW_Northwind_SSIS) | An ETL pipeline turns order records into a star schema for analysis by product, customer and team. | SQL Server, SSIS |
 
 ## Technologies I use
 
